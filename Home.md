@@ -6,7 +6,7 @@
 ### [Чунг Хуинь Дием](https://github.com/ChungHuynhDiem)
 ## Тема2
 ## Документы
-### [https://github.com/yuzhaninplus84/TechProg_MPU/blob/Karina_files/git рисунок.png]
+### [gitрисунок]([https://github.com/yuzhaninplus84/TechProg_MPU/blob/Karina_files/git рисунок.png]) 
 ### [https://github.com/yuzhaninplus84/TechProg_MPU/blob/Karina_files/диаграмма класса.png]
 ### [https://github.com/yuzhaninplus84/TechProg_MPU/blob/Karina_files/гит описание.png]
 ## Ход работы
