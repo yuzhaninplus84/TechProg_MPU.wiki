@@ -6,7 +6,7 @@
 ### [Чунг Хуинь Дием](https://github.com/ChungHuynhDiem)
 ## Тема2
 ## Документы
-###
+### https://github.com/yuzhaninplus84/TechProg_MPU/blob/Karina_files/git%20%D1%80%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA.png
 ###
 ###
 ### https://github.com/yuzhaninplus84/TechProg_MPU/blob/Gayka_files/UseCase.png
