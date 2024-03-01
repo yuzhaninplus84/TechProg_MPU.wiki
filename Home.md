@@ -6,6 +6,9 @@
 ### [Чунг Хуинь Дием](https://github.com/ChungHuynhDiem)
 ## Тема2
 ## Документы
+### [https://github.com/yuzhaninplus84/TechProg_MPU/blob/Karina_files/git рисунок.png]
+### [https://github.com/yuzhaninplus84/TechProg_MPU/blob/Karina_files/диаграмма класса.png]
+### [https://github.com/yuzhaninplus84/TechProg_MPU/blob/Karina_files/гит описание.png]
 ## Ход работы
 ### 16.02-08.03
 ### 1. Левкина Карина Андреевна:"Cтруктура git описание и картинка созданы ветки" 
